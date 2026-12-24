@@ -31,5 +31,6 @@ Client code is private. Details are on my [portfolio](https://leoshiva8760.githu
 
 ## On GitHub
 
+- [laravel-skipcash](https://github.com/leoshiva8760/laravel-skipcash): SkipCash payments for Laravel, with signed requests, a safe webhook and tests
 - [ai-agent-l13](https://github.com/leoshiva8760/ai-agent-l13): Laravel 13 product chat with an AI sales assistant agent
 - [leoshiva8760.github.io](https://github.com/leoshiva8760/leoshiva8760.github.io): my portfolio, built with Next.js and deployed by GitHub Actions
